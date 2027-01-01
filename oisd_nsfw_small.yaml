@@ -1,9 +1,9 @@
-# Version: 202612310812
+# Version: 202701010504
 # Title: oisd nsfw_small
 # Description: Block. Don't break.
 # Syntax: Domains (wildcards)
-# Entries: 18121
-# Last modified: 2026-12-31T08:12:50+0000
+# Entries: 18130
+# Last modified: 2027-01-01T05:04:38+0000
 # Expires: 1 hours
 # License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 # Maintainer: Stephan van Ruth
@@ -319,6 +319,7 @@ payload:
   - DOMAIN-SUFFIX,51fans1.com
   - DOMAIN-SUFFIX,51fzfl.com
   - DOMAIN-SUFFIX,51hub.com
+  - DOMAIN-SUFFIX,51keyifliseyirler024652542.shop
   - DOMAIN-SUFFIX,51keyifliseyirler02523523.shop
   - DOMAIN-SUFFIX,51keyifliseyirler02575463.shop
   - DOMAIN-SUFFIX,51keyifliseyirler0656547.shop
@@ -5101,6 +5102,7 @@ payload:
   - DOMAIN-SUFFIX,fhplatinum.com
   - DOMAIN-SUFFIX,fhup.today
   - DOMAIN-SUFFIX,fhway.live
+  - DOMAIN-SUFFIX,fhxy-c.top
   - DOMAIN-SUFFIX,fibotube.com
   - DOMAIN-SUFFIX,fibtube.com
   - DOMAIN-SUFFIX,fickpension.com
@@ -5490,6 +5492,7 @@ payload:
   - DOMAIN-SUFFIX,freexxxhindi.com
   - DOMAIN-SUFFIX,freexxxmovies.net
   - DOMAIN-SUFFIX,freexxxteeny.com
+  - DOMAIN-SUFFIX,freexxxvideos.mobi
   - DOMAIN-SUFFIX,freeze.xxx
   - DOMAIN-SUFFIX,freieporno.com
   - DOMAIN-SUFFIX,freiepornofilme.com
@@ -6202,6 +6205,7 @@ payload:
   - DOMAIN-SUFFIX,gorecenter.com
   - DOMAIN-SUFFIX,goregrish.com
   - DOMAIN-SUFFIX,goresee.com
+  - DOMAIN-SUFFIX,gorgeusgirlsporn.net
   - DOMAIN-SUFFIX,goroporn.com
   - DOMAIN-SUFFIX,gorzati.com
   - DOMAIN-SUFFIX,gosexpod.com
@@ -9298,6 +9302,7 @@ payload:
   - DOMAIN-SUFFIX,manhwaonline.org
   - DOMAIN-SUFFIX,manhwaread.com
   - DOMAIN-SUFFIX,manhwashot.lat
+  - DOMAIN-SUFFIX,manhwashox.org
   - DOMAIN-SUFFIX,manhwass.lat
   - DOMAIN-SUFFIX,manhwatoon.me
   - DOMAIN-SUFFIX,manhwaus.net
@@ -16225,6 +16230,7 @@ payload:
   - DOMAIN-SUFFIX,watchporn.to
   - DOMAIN-SUFFIX,watchpornfree.info
   - DOMAIN-SUFFIX,watchpornx.com
+  - DOMAIN-SUFFIX,watchstripchat.com
   - DOMAIN-SUFFIX,wav.tv
   - DOMAIN-SUFFIX,wavesideentertainment.com
   - DOMAIN-SUFFIX,waybig.com
@@ -17101,6 +17107,7 @@ payload:
   - DOMAIN-SUFFIX,xnxxgratis.com
   - DOMAIN-SUFFIX,xnxxhamster.net
   - DOMAIN-SUFFIX,xnxxhd.tv
+  - DOMAIN-SUFFIX,xnxxhealth.cc
   - DOMAIN-SUFFIX,xnxxhindi.com
   - DOMAIN-SUFFIX,xnxxho.com
   - DOMAIN-SUFFIX,xnxxhot.cc
@@ -17147,6 +17154,7 @@ payload:
   - DOMAIN-SUFFIX,xnxxxx.click
   - DOMAIN-SUFFIX,xnxxxx.one
   - DOMAIN-SUFFIX,xnxxxxx.pro
+  - DOMAIN-SUFFIX,xnxxy.cc
   - DOMAIN-SUFFIX,xnxxzh.cc
   - DOMAIN-SUFFIX,xo.show
   - DOMAIN-SUFFIX,xoco.vip
@@ -17351,6 +17359,7 @@ payload:
   - DOMAIN-SUFFIX,xvideosporno.blog.br
   - DOMAIN-SUFFIX,xvideosprive.net
   - DOMAIN-SUFFIX,xvideosrei.com
+  - DOMAIN-SUFFIX,xvideostube.cc
   - DOMAIN-SUFFIX,xvideostv.xyz
   - DOMAIN-SUFFIX,xvideosvip.blog
   - DOMAIN-SUFFIX,xvideosws.com
